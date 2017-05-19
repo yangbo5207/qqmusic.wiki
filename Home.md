@@ -1,1 +1,1 @@
-Welcome to the qqmusic wiki!
+广东人民欢迎你
