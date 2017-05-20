@@ -1,6 +1,6 @@
 创建一个子组件Child
 
-```
+```js
 <template>
     <span>{{ message }}</span>
 </template>
@@ -18,7 +18,7 @@
 在父组件中使用
 
 
-```
+```js
 <template>
     <div class="hello">
         <Child message="Hello child!" />
