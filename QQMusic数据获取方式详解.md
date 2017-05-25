@@ -3,7 +3,7 @@
 在develop分支里，项目的src文件里我创建了一个叫做utils的文件夹，该文件夹主要用来存放一些工具性的组件。
 首先为了方便管理，我把所有的API都存在`utils/API.js`中，获取的具体方法统一存放在`utils/request.js`中，同时在`utils/jsonp.js`中封装了一个方法用于获取QQMusic网站的数据。具体的使用方式如下
 
-```
+```js
 jsonp(API.recomList, {
     params: {
         tpl: 'v12',
